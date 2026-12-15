@@ -44,8 +44,8 @@ async function cargarNoticias() {
 
             const contenido = document.createElement("div");
             contenido.className = "articulo-texto";
-            contenido.textContent = noticia.content || noticia.description;
-
+            contenido.textContent = (noticia.content || noticia.description || "").replace(/\\n/g, "\n");
+            
             const volver = document.createElement("a");
             volver.href = "./#noticias";
             volver.className = "boton-volver";
