@@ -413,9 +413,22 @@ section {
 
 #lista-noticias .noticia .noticia-contenido h3 {
     color: #292929 !important;
+}
 
+.noticia-contenido {
+    color: #333333;
+}
 
 .noticia-descripcion {
+    color: #444444 !important;
+    line-height: 1.6;
+}
+
+.noticia-info {
+    font-size: 13px;
+    color: #666666 !important;
+    margin-bottom: 15px;
+}
     color: #555;
     line-height: 1.5;
 }
