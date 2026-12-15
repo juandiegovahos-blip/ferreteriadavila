@@ -850,3 +850,10 @@ footer p {
     background-color: #982b25 !important;
     color: #fff !important;
 }
+#lista-noticias .noticia .noticia-info {
+    color: #666 !important;
+}
+
+#lista-noticias .noticia .noticia-descripcion {
+    color: #444 !important;
+}
