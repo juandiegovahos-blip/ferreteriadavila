@@ -411,6 +411,10 @@ section {
     color: #292929;
 }
 
+#lista-noticias .noticia .noticia-contenido h3 {
+    color: #292929 !important;
+
+
 .noticia-descripcion {
     color: #555;
     line-height: 1.5;
