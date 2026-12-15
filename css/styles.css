@@ -850,10 +850,13 @@ footer p {
     background-color: #982b25 !important;
     color: #fff !important;
 }
-#lista-noticias .noticia .noticia-info {
-    color: #666 !important;
+/* CORRECCIÓN DEFINITIVA DEL TEXTO DE NOTICIAS */
+#noticias #lista-noticias .noticia .noticia-info {
+    color: #555555 !important;
+    opacity: 1 !important;
 }
 
-#lista-noticias .noticia .noticia-descripcion {
-    color: #444 !important;
+#noticias #lista-noticias .noticia .noticia-descripcion {
+    color: #444444 !important;
+    opacity: 1 !important;
 }
