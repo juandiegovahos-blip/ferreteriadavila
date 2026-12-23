@@ -7,8 +7,13 @@
         "titulo": "Martillo eléctrico",
         "imagen": "../assets/fotos/martillo dewalt.jpeg"
     },
-    {
+        {
         "titulo": "Bote de pintura",
         "imagen": "../assets/fotos/reventon.jpeg"
+    },
+    {
+        "titulo": "Especial Reyes Magos",
+        "imagen": "../img/reyes_magos.png"
     }
 ]
+    
