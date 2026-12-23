@@ -1,9 +1,5 @@
 [
     {
-        "titulo": "Reyes Magos",
-        "imagen": "../assets/fotos/"reyes_magos.png"
-    },
-    {
         "titulo": "Brochas",
         "imagen": "../assets/fotos/brochas.jpeg"
     },
